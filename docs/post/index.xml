@@ -3,12 +3,26 @@
   <channel>
     <title>Random Journal Entries :: Lumina Desktop Environment</title>
     <link>https://lumina-desktop.org/post/index.html</link>
-    <description>This is a collections of random thoughts, ideas, or general ramblings.&#xA;All Journal Entries: Newest first Help requested for three big items for Lumina 2022-02-08&#xA;In this post I mentioned some of the major work that is on the road map for Lumina, and I’ve finally made the time to expand on this a little more. In this post, I’m going to cover three of the big-ticket items I need help with. However, before I get into that, a few points worth mentioning. C++/Qt experience is a definite requirement. It’s not that I have anything against Python or Go, but Lumina is written with C++/Qt, so that’s what you’ll need to know. Along with that, you will need to be willing to submit your code contributions under a BSD 3-Clause. ... Lumina 1.6.2 released. 2021-12-25</description>
+    <description>This is a collections of random thoughts, ideas, or general ramblings.&#xA;All Journal Entries: Newest first Lumina Terminal 2026-12-15&#xA;Who am I? Where am I? What was I doing before the lights went out? These are questions that have occupied the minds of philosophers for millennia, and the minds of systems administrators following an unexpected reboot. Through the extraordinary ingenuity of man, we have acquired the ability to command machines on distant continents, to traverse vast digital landscapes without ever leaving our chairs, and to wield, with a few keystrokes, the power to bring entire kingdoms to their knees. And yet, in all our technological sophistication, we remain remarkably susceptible to mistaking one little black rectangle for another. ... Lumina Updates 2026-12-14&#xA;Before I start, I would again like to thank Adriaan de Groot and Andrey Grozin for their help in getting the cmake build up and running. All of my work that follows is built upon what they did. OK, so what’s been going on with Lumina for the past… looks at calendar… pulls out calculator… 465 days. Which I’d like to congratulate myself about because it’s better than Lumina’s prior quiet streak of 611 days. ...</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <copyright>(c) 2012-2021 : Ken Moore &amp; (c) 2021-2026 : JT Pennington</copyright>
-    <lastBuildDate>Tue, 08 Feb 2022 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://lumina-desktop.org/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lumina Terminal</title>
+      <link>https://lumina-desktop.org/post/2026-12-15/index.html</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://lumina-desktop.org/post/2026-12-15/index.html</guid>
+      <description>Got shell?</description>
+    </item>
+    <item>
+      <title>Lumina Updates</title>
+      <link>https://lumina-desktop.org/post/2026-12-14/index.html</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://lumina-desktop.org/post/2026-12-14/index.html</guid>
+      <description>What&#39;s been cooking in Lumina</description>
+    </item>
     <item>
       <title>Help requested for three big items for Lumina</title>
       <link>https://lumina-desktop.org/post/2022-02-08/index.html</link>
