@@ -25,18 +25,18 @@
     <meta itemprop="dateModified" content="2026-12-14T00:00:00+00:00">
     <meta itemprop="wordCount" content="826">
     <title>Lumina Updates :: Lumina Desktop Environment</title>
-    <link href="/images/favicon.png?1797316071" rel="icon" type="image/png">
-    <link href="/css/fontawesome-all.min.css?1797316071" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/css/fontawesome-all.min.css?1797316071" rel="stylesheet"></noscript>
-    <link href="/css/nucleus.css?1797316071" rel="stylesheet">
-    <link href="/css/auto-complete.css?1797316071" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/css/auto-complete.css?1797316071" rel="stylesheet"></noscript>
-    <link href="/css/perfect-scrollbar.min.css?1797316071" rel="stylesheet">
-    <link href="/css/fonts.css?1797316071" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/css/fonts.css?1797316071" rel="stylesheet"></noscript>
-    <link href="/css/theme.css?1797316071" rel="stylesheet">
-    <link href="/css/theme-mine.css?1797316071" rel="stylesheet" id="R-variant-style">
-    <link href="/css/chroma-relearn-light.css?1797316071" rel="stylesheet" id="R-variant-chroma-style">
-    <link href="/css/variant.css?1797316071" rel="stylesheet">
-    <link href="/css/print.css?1797316071" rel="stylesheet" media="print">
-    <script src="/js/variant.js?1797316071"></script>
+    <link href="/images/favicon.png?1797316215" rel="icon" type="image/png">
+    <link href="/css/fontawesome-all.min.css?1797316215" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/css/fontawesome-all.min.css?1797316215" rel="stylesheet"></noscript>
+    <link href="/css/nucleus.css?1797316215" rel="stylesheet">
+    <link href="/css/auto-complete.css?1797316215" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/css/auto-complete.css?1797316215" rel="stylesheet"></noscript>
+    <link href="/css/perfect-scrollbar.min.css?1797316215" rel="stylesheet">
+    <link href="/css/fonts.css?1797316215" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/css/fonts.css?1797316215" rel="stylesheet"></noscript>
+    <link href="/css/theme.css?1797316215" rel="stylesheet">
+    <link href="/css/theme-mine.css?1797316215" rel="stylesheet" id="R-variant-style">
+    <link href="/css/chroma-relearn-light.css?1797316215" rel="stylesheet" id="R-variant-chroma-style">
+    <link href="/css/variant.css?1797316215" rel="stylesheet">
+    <link href="/css/print.css?1797316215" rel="stylesheet" media="print">
+    <script src="/js/variant.js?1797316215"></script>
     <script>
       window.relearn = window.relearn || {};
       window.relearn.relBasePath='..\/..';
@@ -44,7 +44,7 @@
       window.relearn.absBaseUri='https:\/\/lumina-desktop.org';
       window.relearn.disableAnchorCopy=false;
       window.relearn.disableAnchorScrolling=false;
-      window.index_js_url="/index.search.js?1797316071";
+      window.index_js_url="/index.search.js?1797316215";
       // variant stuff
       window.variants && variants.init( [ 'mine' ] );
       // translations
@@ -114,15 +114,15 @@
 
 <p>Before I start, I would again like to thank Adriaan de Groot and Andrey Grozin for their help in getting the cmake build up and running. All of my work that follows is built upon what they did.</p>
 <p>OK, so what&rsquo;s been going on with Lumina for the past&hellip; looks at calendar&hellip; pulls out calculator&hellip; 465 days.
-Which I&rsquo;d like to congratulate myself about because it&rsquo;s better than <a href="https://lumina-desktop.org/post/2021-10-05/" rel="external" target="_blank">Lumina&rsquo;s prior quiet streak of 611 days</a>.
-<a href="#R-image-f70fb8513a009f2b6ad41f99c0b72999" class="lightbox-link"><img class="noborder lazy lightbox noshadow figure-image" loading="lazy" src="https://i.redd.it/obvqaa0lhn841.jpg" style=" height: auto; width: auto;"></a>
-<a href="javascript:history.back();" class="lightbox-back" id="R-image-f70fb8513a009f2b6ad41f99c0b72999"><img class="noborder lazy lightbox noshadow lightbox-image" loading="lazy" src="https://i.redd.it/obvqaa0lhn841.jpg"></a></p>
+Which I&rsquo;d like to congratulate myself about because it&rsquo;s better than <a href="https://lumina-desktop.org/post/2021-10-05/" rel="external" target="_blank">Lumina&rsquo;s prior quiet streak of 611 days</a>.</p>
+<p><a href="#R-image-dfb4edf62dfe2e0eb9269f4e5ba62c04" class="lightbox-link"><img class="noborder lazy lightbox noshadow figure-image" loading="lazy" src="https://i.redd.it/obvqaa0lhn841.jpg" style=" height: auto; width: auto;"></a>
+<a href="javascript:history.back();" class="lightbox-back" id="R-image-dfb4edf62dfe2e0eb9269f4e5ba62c04"><img class="noborder lazy lightbox noshadow lightbox-image" loading="lazy" src="https://i.redd.it/obvqaa0lhn841.jpg"></a></p>
 <p>So what&rsquo;s happened&hellip; well the short answer is&hellip; a lot.</p>
 <p>The refactor of the lumina-config utility into individual tools in the newly made &rsquo;lumina-control-center&rsquo; is done. This makes the desktop configuration more unix-y in that each tool does one thing and does it well&hellip; rather than one config tool to rule them all.</p>
 <p>The work going from Qt5 to Qt6 is&hellip; mostly done. It&rsquo;s not merged yet, because there&rsquo;s a bunch of testing that needs to happen, but it&rsquo;s building and running on both Linux and FreeBSD.  As always, test it and yell at me if you find bugs.
 You can follow along with that work with these links:</p>
-<p><a href="https://github.com/lumina-desktop/lumina/tree/qt6-conversion" rel="external" target="_blank">https://github.com/lumina-desktop/lumina/tree/qt6-conversion</a>
-<a href="https://github.com/lumina-desktop/lumina/issues/845" rel="external" target="_blank">https://github.com/lumina-desktop/lumina/issues/845</a></p>
+<p><a href="https://github.com/lumina-desktop/lumina/tree/qt6-conversion" rel="external" target="_blank">https://github.com/lumina-desktop/lumina/tree/qt6-conversion</a></p>
+<p><a href="https://github.com/lumina-desktop/lumina/issues/845" rel="external" target="_blank">https://github.com/lumina-desktop/lumina/issues/845</a></p>
 <p>And the wayland work is progressing along nicely.</p>
 <p>So what&rsquo;s the plan?</p>
 <p>The current Qt5 X11 desktop will remain as is, it&rsquo;s not going anywhere for people that want to use it.  The Qt6 X11 desktop is working through teething issues. The current repo is <code>lumina-desktop/lumina</code>, with the release of the Qt6 desktop it will become <code>lumina-desktop/lumina-x11</code></p>
@@ -132,10 +132,10 @@ Along with the wayland work, the individual desktop utilities will be broken out
 <p>I&rsquo;ve been tinkering with these utilities on and off for the past year on my local gitea instance, but I&rsquo;ve pushed a few into their own repos.  To be clear, these are intended for the Wayland desktop, but they may operate perfectly fine on X11&hellip; dont know&hellip; havent tried.</p>
 <p>The first few are Lumina-Terminal, Lumina-Photo, Lumina-Sudo, and liblumina. (the latter is required for the others)</p>
 <p>You can find them at their own repos with obvious names that you would expect:</p>
-<p><a href="https://github.com/lumina-desktop/lumina-terminal" rel="external" target="_blank">https://github.com/lumina-desktop/lumina-terminal</a>
-<a href="https://github.com/lumina-desktop/lumina-photo" rel="external" target="_blank">https://github.com/lumina-desktop/lumina-photo</a>
-<a href="https://github.com/lumina-desktop/lumina-sudo" rel="external" target="_blank">https://github.com/lumina-desktop/lumina-sudo</a>
-<a href="https://github.com/lumina-desktop/liblumina" rel="external" target="_blank">https://github.com/lumina-desktop/liblumina</a></p>
+<p><a href="https://github.com/lumina-desktop/lumina-terminal" rel="external" target="_blank">https://github.com/lumina-desktop/lumina-terminal</a></p>
+<p><a href="https://github.com/lumina-desktop/lumina-photo" rel="external" target="_blank">https://github.com/lumina-desktop/lumina-photo</a></p>
+<p><a href="https://github.com/lumina-desktop/lumina-sudo" rel="external" target="_blank">https://github.com/lumina-desktop/lumina-sudo</a></p>
+<p><a href="https://github.com/lumina-desktop/liblumina" rel="external" target="_blank">https://github.com/lumina-desktop/liblumina</a></p>
 <p>So about the Wayland work&hellip; turns out it&rsquo;s going really well. Ive already got wayfire up and running and some applications running fine. Just need to work out some bugs with the panel.
 Turns out waiting to do the wayland work has been beneficial, someone else has done most of the heavy lifting. 🤣</p>
 <p>So yes, Lumina now runs as a Wayland desktop. This work is not public yet because it&rsquo;s pretty gnarly now, and I want to clean some things up first before pushing to the new repo. The short version: the desktop, panels, menus, system tray, screen lock, screenshots, display settings and the control center all work under Wayland in a Linux test VM. It has not yet been run on real hardware, with two monitors, or on FreeBSD. That will all come later.</p>
@@ -177,12 +177,12 @@ Turns out waiting to do the wayland work has been beneficial, someone else has d
         <script>
           var contentLangs=['en'];
         </script>
-        <script src="/js/auto-complete.js?1797316071" defer></script>
-        <script src="/js/lunr/lunr.min.js?1797316071" defer></script>
-        <script src="/js/lunr/lunr.stemmer.support.min.js?1797316071" defer></script>
-        <script src="/js/lunr/lunr.multi.min.js?1797316071" defer></script>
-        <script src="/js/lunr/lunr.en.min.js?1797316071" defer></script>
-        <script src="/js/search.js?1797316071" defer></script>
+        <script src="/js/auto-complete.js?1797316215" defer></script>
+        <script src="/js/lunr/lunr.min.js?1797316215" defer></script>
+        <script src="/js/lunr/lunr.stemmer.support.min.js?1797316215" defer></script>
+        <script src="/js/lunr/lunr.multi.min.js?1797316215" defer></script>
+        <script src="/js/lunr/lunr.en.min.js?1797316215" defer></script>
+        <script src="/js/search.js?1797316215" defer></script>
       </div>
       <div id="R-homelinks" class="default-animation homelinks">
         <ul>
@@ -277,8 +277,8 @@ Turns out waiting to do the wayland work has been beneficial, someone else has d
       </div>
     </aside>
 
-    <script src="/js/clipboard.min.js?1797316071" defer></script>
-    <script src="/js/perfect-scrollbar.min.js?1797316071" defer></script>
-    <script src="/js/theme.js?1797316071" defer></script>
+    <script src="/js/clipboard.min.js?1797316215" defer></script>
+    <script src="/js/perfect-scrollbar.min.js?1797316215" defer></script>
+    <script src="/js/theme.js?1797316215" defer></script>
   </body>
 </html>
